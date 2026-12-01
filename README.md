@@ -40,7 +40,6 @@ I turn rough ideas into working tools — usually with a model somewhere in the 
 | **[AgentKaban](https://github.com/finn1262/AgentKaban)** | AgentKaban — a session-scoped delegation board for orchestrator agents in OpenCode | `TypeScript` `Luau` |
 | **[AgentMessage](https://github.com/finn1262/AgentMessage)** | Local agent-to-agent messaging plugin for OpenCode sessions | `TypeScript` |
 | **[BTC-Transaction-Tracker](https://github.com/finn1262/BTC-Transaction-Tracker)** ⭐ 1 | Real-time TUI aggregating BTC buy/sell trades from 9 exchanges. MIT licensed. | `Python` `Textual` `SQLite` |
-| **[Ecode_Cli](https://github.com/finn1262/Ecode_Cli)** | Early-stage CLI agent for rapid idea-to-program workflows. | `Python` `LLM agents` |
 
 <details>
 <summary><b>🧱 C++ practice archive</b> — OOP, control flow, and console systems built from scratch</summary>
@@ -51,7 +50,7 @@ I turn rough ideas into working tools — usually with a model somewhere in the 
 
 </details>
 
-<sub>📦 **22** public projects · 🧱 **18** practice builds · ⭐ **1** star · [all repositories](https://github.com/finn1262?tab=repositories) · index refreshed automatically from the GitHub API</sub>
+<sub>📦 **21** public projects · 🧱 **18** practice builds · ⭐ **1** star · [all repositories](https://github.com/finn1262?tab=repositories) · index refreshed automatically from the GitHub API</sub>
 <!-- AUTO-PROJECTS:END -->
 
 ---
