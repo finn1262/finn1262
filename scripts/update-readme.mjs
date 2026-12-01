@@ -215,7 +215,7 @@ const totalStars = repos.reduce((sum, repo) => sum + (repo.stargazers_count || 0
 lines.push(
   "<sub>📦 **" + repoCount + "** public " + (repoCount === 1 ? "project" : "projects") +
   " · ⭐ **" + totalStars + "** " + (totalStars === 1 ? "star" : "stars") +
-  " · index refreshed automatically from the GitHub API</sub>"
+  " · [all repositories](https://github.com/" + username + "?tab=repositories) · index refreshed automatically from the GitHub API</sub>"
 );
 
 const readme = fs.readFileSync(README_PATH, "utf8");
