@@ -1,0 +1,73 @@
+{
+  "username": "finn1262",
+  "recentLimit": 3,
+  "featured": [
+    {
+      "repo": "AgentKaban",
+      "description": "AgentKaban — a session-scoped delegation board for orchestrator agents in OpenCode",
+      "stack": ["TypeScript", "Luau"]
+    },
+    {
+      "repo": "AgentMessage",
+      "description": "Local agent-to-agent messaging plugin for OpenCode sessions",
+      "stack": ["TypeScript"]
+    },
+    {
+      "repo": "BTC-5M-Polybot-Prototype",
+      "title": "BTC-5M-Polybot",
+      "description": "Paper/live BTC 5-minute trading bot prototype for Polymarket, with web and terminal dashboards.",
+      "stack": ["Python", "Flask", "Textual"]
+    },
+    {
+      "repo": "BTC-Transaction-Tracker",
+      "description": "Real-time TUI aggregating BTC buy/sell trades from 9 exchanges. MIT licensed.",
+      "stack": ["Python", "Textual", "SQLite"]
+    },
+    {
+      "repo": "Ecode_Cli",
+      "description": "Early-stage CLI agent for rapid idea-to-program workflows.",
+      "stack": ["Python", "LLM agents"]
+    }
+  ],
+  "practice": {
+    "title": "C++ practice archive",
+    "summary": "OOP, control flow, and console systems built from scratch",
+    "extraLabel": "More practice",
+    "languages": ["C++"],
+    "groups": [
+      {
+        "label": "Systems",
+        "repos": [
+          "LoginSystem",
+          "ChatSystem",
+          "ChatSystem_Revamp",
+          "Ordering-System",
+          "OrderingSystem_SwitchCase",
+          "Sales_System",
+          "Ticketing_System"
+        ]
+      },
+      {
+        "label": "Grading & records",
+        "repos": [
+          "Grading_System",
+          "Senior_High_Grading_System",
+          "Grading-System-WIth-Attendance-Practice"
+        ]
+      },
+      {
+        "label": "Fundamentals",
+        "repos": [
+          "Loop-Practice",
+          "Do-While-Loop-Practice",
+          "C-Loop-Practice",
+          "Guessing-Game",
+          "Selection_Conditional_System_Practice",
+          "Mathematical_Operator_Selection_System_Practice",
+          "Simple_Letter_System",
+          "System-Collection-Practice"
+        ]
+      }
+    ]
+  }
+}
