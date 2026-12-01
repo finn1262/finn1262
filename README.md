@@ -38,8 +38,8 @@ I turn rough ideas into working tools — usually with a model somewhere in the 
 | Project | What it does | Stack |
 |:---|:---|:---|
 | **[AgentKaban](https://github.com/finn1262/AgentKaban)** | AgentKaban — a session-scoped delegation board for orchestrator agents in OpenCode | `TypeScript` `Luau` |
-| **[AgentMessage](https://github.com/finn1262/AgentMessage)** | Local agent-to-agent messaging plugin for OpenCode sessions | `TypeScript` |
 | **[BTC-Transaction-Tracker](https://github.com/finn1262/BTC-Transaction-Tracker)** ⭐ 1 | Real-time TUI aggregating BTC buy/sell trades from 9 exchanges. MIT licensed. | `Python` `Textual` `SQLite` |
+| **[AgentLounge](https://github.com/finn1262/AgentLounge)** | Local agent-to-agent messaging plugin for OpenCode sessions | `TypeScript` |
 
 <details>
 <summary><b>🧱 C++ practice archive</b> — OOP, control flow, and console systems built from scratch</summary>
