@@ -212,8 +212,12 @@ if (other.length > 0) {
 
 const repoCount = repos.length;
 const totalStars = repos.reduce((sum, repo) => sum + (repo.stargazers_count || 0), 0);
+const practiceLabel = practiceRepos.length > 0
+  ? " · 🧱 **" + practiceRepos.length + "** practice " + (practiceRepos.length === 1 ? "build" : "builds")
+  : "";
 lines.push(
   "<sub>📦 **" + repoCount + "** public " + (repoCount === 1 ? "project" : "projects") +
+  practiceLabel +
   " · ⭐ **" + totalStars + "** " + (totalStars === 1 ? "star" : "stars") +
   " · [all repositories](https://github.com/" + username + "?tab=repositories) · index refreshed automatically from the GitHub API</sub>"
 );
