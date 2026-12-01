@@ -35,7 +35,8 @@ I turn rough ideas into working tools — usually with a model somewhere in the 
 
 | Project | What it does | Stack |
 |:---|:---|:---|
-| **[OpenKaban](https://github.com/finn1262/openkaban)** | Agent-managed Kanban boards for OpenCode — planner, dispatcher, and review lanes. MIT licensed. | `TypeScript` `Luau` |
+| **[AgentKaban](https://github.com/finn1262/AgentKaban)** | AgentKaban — a session-scoped delegation board for orchestrator agents in OpenCode | `TypeScript` `Luau` |
+| **[AgentMessage](https://github.com/finn1262/AgentMessage)** | Local agent-to-agent messaging plugin for OpenCode sessions | `TypeScript` |
 | **[BTC-5M-Polybot](https://github.com/finn1262/BTC-5M-Polybot-Prototype)** | Paper/live BTC 5-minute trading bot prototype for Polymarket, with web and terminal dashboards. | `Python` `Flask` `Textual` |
 | **[BTC-Transaction-Tracker](https://github.com/finn1262/BTC-Transaction-Tracker)** | Real-time TUI aggregating BTC buy/sell trades from 9 exchanges. MIT licensed. | `Python` `Textual` `SQLite` |
 | **[Ecode_Cli](https://github.com/finn1262/Ecode_Cli)** | Early-stage CLI agent for rapid idea-to-program workflows. | `Python` `LLM agents` |
