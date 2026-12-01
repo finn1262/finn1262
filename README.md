@@ -51,7 +51,7 @@ I turn rough ideas into working tools — usually with a model somewhere in the 
 
 </details>
 
-<sub>📦 **22** public projects · ⭐ **1** star · [all repositories](https://github.com/finn1262?tab=repositories) · index refreshed automatically from the GitHub API</sub>
+<sub>📦 **22** public projects · 🧱 **18** practice builds · ⭐ **1** star · [all repositories](https://github.com/finn1262?tab=repositories) · index refreshed automatically from the GitHub API</sub>
 <!-- AUTO-PROJECTS:END -->
 
 ---
