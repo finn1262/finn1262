@@ -8,7 +8,7 @@
       "stack": ["TypeScript", "Luau"]
     },
     {
-      "repo": "AgentMessage",
+      "repo": "AgentLounge",
       "description": "Local agent-to-agent messaging plugin for OpenCode sessions",
       "stack": ["TypeScript"]
     },
@@ -22,11 +22,6 @@
       "repo": "BTC-Transaction-Tracker",
       "description": "Real-time TUI aggregating BTC buy/sell trades from 9 exchanges. MIT licensed.",
       "stack": ["Python", "Textual", "SQLite"]
-    },
-    {
-      "repo": "Ecode_Cli",
-      "description": "Early-stage CLI agent for rapid idea-to-program workflows.",
-      "stack": ["Python", "LLM agents"]
     }
   ],
   "practice": {
