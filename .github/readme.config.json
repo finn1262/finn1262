@@ -3,20 +3,24 @@
   "recentLimit": 3,
   "featured": [
     {
+      "repo": "OChart",
+      "description": "Open-source, self-hostable charting workstation for markets — fast charts, indicators, drawings, alerts and bar replay.",
+      "stack": ["TypeScript", "React", "Fastify", "Docker"]
+    },
+    {
+      "repo": "5mBTC-UpDown-Bot",
+      "description": "BTC 5-minute Up/Down trading bot for Polymarket, with desktop console and terminal dashboard.",
+      "stack": ["Python", "TypeScript"]
+    },
+    {
       "repo": "AgentKaban",
-      "description": "AgentKaban — a session-scoped delegation board for orchestrator agents in OpenCode",
+      "description": "Session-scoped delegation board for orchestrator agents in OpenCode.",
       "stack": ["TypeScript", "Luau"]
     },
     {
       "repo": "AgentLounge",
-      "description": "Local agent-to-agent messaging plugin for OpenCode sessions",
+      "description": "Local agent-to-agent messaging plugin for OpenCode sessions.",
       "stack": ["TypeScript"]
-    },
-    {
-      "repo": "BTC-5M-Polybot-Prototype",
-      "title": "BTC-5M-Polybot",
-      "description": "Paper/live BTC 5-minute trading bot prototype for Polymarket, with web and terminal dashboards.",
-      "stack": ["Python", "Flask", "Textual"]
     },
     {
       "repo": "BTC-Transaction-Tracker",
