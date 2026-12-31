@@ -4,8 +4,8 @@
   "featured": [
     {
       "repo": "OChart",
-      "description": "Open-source, self-hostable charting workstation for markets — fast charts, indicators, drawings, alerts and bar replay.",
-      "stack": ["TypeScript", "React", "Fastify", "Docker"]
+      "description": "Native Windows open-source TradingView alternative in Rust — own D3D11 renderer, 7 live venues, perps/futures, drawings, alerts and bar replay; v0.1.0-beta.1 released.",
+      "stack": ["Rust", "Direct3D 11", "DirectWrite", "Win32"]
     },
     {
       "repo": "5mBTC-UpDown-Bot",
